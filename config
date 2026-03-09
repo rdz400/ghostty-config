@@ -1,0 +1,8 @@
+font-family = SF Mono
+font-size = 14
+window-padding-x = 15
+quick-terminal-position = center
+cursor-style = block
+shell-integration-features = no-cursor
+theme = dark:Builtin Dark,light:Builtin Light
+background-opacity = 0.98
